@@ -1,0 +1,5 @@
+## Interface: 16001
+## Title: WoW Forever Reputations
+## Notes: Show watched faction progress with /wfr.
+## Version: 0.1.0
+Reputations.lua
